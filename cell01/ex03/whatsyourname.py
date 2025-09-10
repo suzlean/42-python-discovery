@@ -1,0 +1,5 @@
+print("Hey, what's your first name?")
+a = input()
+print("And your last name?")
+b = input()
+print("Well, pleased to meet you," + a.strip() + " " + b.strip() + ".")
